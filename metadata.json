@@ -1,0 +1,6 @@
+{
+  "name": "DevOps Observability & Uptime Center",
+  "description": "DevOps platform observability suite for system health, LLM spend & token tracking with guardrails, deep health checks, error alerting, and CI/CD pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
